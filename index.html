@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>抽獎輪盤 - 香港質心教育科技</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">香港質心教育科技</h1>
+        
+        <div class="main-content">
+            <div class="wheel-section">
+                <div class="wheel-container">
+                    <canvas id="wheelCanvas"></canvas>
+                    <button id="spinButton" class="spin-button">按一下以旋轉</button>
+                </div>
+            </div>
+            
+            <div class="result-section">
+                <div class="result-box">
+                    <h2>抽獎結果</h2>
+                    <div id="result" class="result-text">等待抽獎...</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="items-section">
+            <div class="items-header">
+                <h2>抽獎項目</h2>
+                <div class="button-group">
+                    <button id="addItem" class="control-button">+ 增加項目</button>
+                    <button id="removeItem" class="control-button">- 減少項目</button>
+                </div>
+            </div>
+            <div id="itemsList" class="items-list">
+                <div class="item-input-wrapper">
+                    <input type="text" class="item-input" placeholder="輸入獎勵名稱" value="獎項一">
+                </div>
+                <div class="item-input-wrapper">
+                    <input type="text" class="item-input" placeholder="輸入獎勵名稱" value="獎項二">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
